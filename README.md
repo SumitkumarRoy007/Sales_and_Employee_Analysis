@@ -1,6 +1,6 @@
-# 📊 Data Analyst Minor Projects
+# 📊 Data Analyst Projects
 
-This repository contains 2 Minor Projects built using SQL & Excel for my Data Analyst Portfolio.
+This repository contains 2 Projects built using SQL & Excel for my Data Analyst Portfolio.
 
 ---
 
