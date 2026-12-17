@@ -103,10 +103,3 @@ select department, round(avg(exact_salary),0) as avg_salary from srijan_emp grou
 
 ### 🛠️ Tech Stack
 `Python` `Excel` `MySQL`
-
-### 👨‍💻 About Me
-Aspiring Data Analyst | Major Project: Kolkata House Price Prediction (1 Lakh+ rows) | 2 Minor Projects
-
-### 🔗 Portfolio
-- Major Project: [Kolkata House Price](https://github.com/SumitkumarRoy007)
-- Minor Projects: This Repo
