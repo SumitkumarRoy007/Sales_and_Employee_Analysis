@@ -1,4 +1,4 @@
-# 📊 Data Analyst Projects
+# 📊 Sales and Employee Analysis Project
 
 This repository contains 2 Projects built using SQL & Excel for my Data Analyst Portfolio.
 
